@@ -1,0 +1,2 @@
+venda_id,cliente_id,produto_id,funcionario_id,valor,data_ingestao
+1000,1,10,100,1000,2026-05-01

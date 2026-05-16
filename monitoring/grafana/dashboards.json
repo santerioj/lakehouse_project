@@ -1,0 +1,17 @@
+{
+  "dashboard": {
+    "title": "Lakehouse Pipeline Monitoring",
+    "panels": [
+      {
+        "type": "graph",
+        "title": "Spark Jobs Duration",
+        "targets": [{ "expr": "spark_job_duration_seconds", "legendFormat": "{{job}}" }]
+      },
+      {
+        "type": "graph",
+        "title": "Airflow DAG Runs",
+        "targets": [{ "expr": "airflow_dag_run_count", "legendFormat": "{{dag_id}}" }]
+      }
+    ]
+  }
+}
